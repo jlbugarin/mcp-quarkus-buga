@@ -1,0 +1,6 @@
+2025-08-22 21:42:10,395 buga C:\Program Files\RedHat\java-21-openjdk-21.0.7.0.6-1\bin\java.exe[35636] INFO  [io.quarkus] (Quarkus Main Thread) mcp-quarkus-buga 1.0.0-SNAPSHOT on JVM (powered by Quarkus 3.20.2.redhat-00003) started in 3.140s. Listening on: http://localhost:8080
+2025-08-22 21:42:10,397 buga C:\Program Files\RedHat\java-21-openjdk-21.0.7.0.6-1\bin\java.exe[35636] INFO  [io.quarkus] (Quarkus Main Thread) Profile dev activated. Live Coding activated.
+2025-08-22 21:42:10,398 buga C:\Program Files\RedHat\java-21-openjdk-21.0.7.0.6-1\bin\java.exe[35636] INFO  [io.quarkus] (Quarkus Main Thread) Installed features: [cdi, mcp-server-stdio, qute, rest, rest-client, rest-client-jackson, smallrye-context-propagation, vertx]
+2025-08-22 21:43:49,733 buga C:\Program Files\RedHat\java-21-openjdk-21.0.7.0.6-1\bin\java.exe[35636] WARNING [org.aes.rea.ter.imp.AbstractWindowsTerminal] (Console Shutdown Hook) Failed to write out.
+2025-08-22 21:43:49,740 buga C:\Program Files\RedHat\java-21-openjdk-21.0.7.0.6-1\bin\java.exe[35636] WARNING [org.aes.rea.ter.imp.AbstractWindowsTerminal] (Shutdown thread) Failed to write out.
+2025-08-22 21:43:49,740 buga C:\Program Files\RedHat\java-21-openjdk-21.0.7.0.6-1\bin\java.exe[35636] INFO  [io.quarkus] (Shutdown thread) mcp-quarkus-buga stopped in 0.010s
