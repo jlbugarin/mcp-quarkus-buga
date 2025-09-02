@@ -1,0 +1,11 @@
+{
+	"mcpServers": {
+    "quarkus-test": {
+      "command": "java",
+      "args": ["-jar", "C:\\mcp-quarkus-buga\\target\\quarkus-app\\quarkus-run.jar"],
+      "env": {
+        "PORT": "8080"
+      }
+    }
+  }
+}
